@@ -1,0 +1,17 @@
+Belaoty Gasy
+
+This product includes software developed by the Giretra contributors:
+
+  Giretra - https://github.com/giretra/giretra
+  Copyright 2025 The Giretra Contributors
+  Licensed under the Apache License, Version 2.0 (see LICENSE)
+  Commit 7eba2929a53167a5e26b36299297ac1d78d75379
+
+The rules engine in src/core and its tests in tests/core were translated from Giretra's
+C# code (src/Giretra.Core, tests/Giretra.Core.Tests) to C++ and changed: among other
+things, the game advances step by step instead of calling the players, and refuses
+illegal actions. The computer player Antonony (src/core/Antonony) and the solver
+(src/core/Solver) are translated from its DeterministicPlayerAgent and
+DoubleDummySolver. Each translated file says so at its top.
+
+Belaoty Gasy is a separate project, not made or endorsed by Giretra.
